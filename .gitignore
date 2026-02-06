@@ -1,0 +1,16 @@
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+
+android/.gradle/
+android/local.properties
+
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+
+.vscode/
+.idea/
+*.iml
